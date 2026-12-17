@@ -36,6 +36,7 @@ I've delivered accounting / ERP systems that real businesses use every day, and 
 |---|---|
 | 🚿 **[AlRashid Plus](https://github.com/mohamad-alshatter/AlRashid-Plus)** | Offline accounting &amp; inventory system for a sanitary-supplies store — two currencies, invoices, stock, cash, reports and an offline Arabic AI assistant |
 | 🧱 **[Fusoul Arbaa Plus](https://github.com/mohamad-alshatter/FusoulArbaa-Plus)** | ERP for a concrete-block factory — production recipes, worker payroll, automatic block pricing, OneDrive Excel sync and an offline Arabic AI assistant |
+| 🏢 **[Group 123 Real-Estate Website](https://github.com/mohamad-alshatter/RealEstate-Website)** | Arabic real-estate website with a 7-page admin panel — editable content, property management, user roles, client leads and analytics (PHP, MySQL, JS) |
 | 📱 **VeloxBooking** | Mobile booking app with three interfaces and its own database — published on Google Play and the App Store |
 
 <table>
