@@ -38,6 +38,17 @@ I've delivered accounting / ERP systems that real businesses use every day, and 
 | 🧱 **[Fusoul Arbaa Plus](https://github.com/mohamad-alshatter/FusoulArbaa-Plus)** | ERP for a concrete-block factory — production recipes, worker payroll, automatic block pricing, OneDrive Excel sync and an offline Arabic AI assistant |
 | 📱 **VeloxBooking** | Mobile booking app with three interfaces and its own database — published on Google Play and the App Store |
 
+<table>
+<tr>
+<td align="center"><a href="https://github.com/mohamad-alshatter/AlRashid-Plus"><img src="https://raw.githubusercontent.com/mohamad-alshatter/mohamad-alshatter/main/screenshots/alrashid-dashboard.png" width="400" alt="AlRashid Plus"/></a><br/><sub><b>AlRashid Plus</b> — dashboard</sub></td>
+<td align="center"><a href="https://github.com/mohamad-alshatter/FusoulArbaa-Plus"><img src="https://raw.githubusercontent.com/mohamad-alshatter/mohamad-alshatter/main/screenshots/fusoul-dashboard.png" width="400" alt="Fusoul Arbaa Plus"/></a><br/><sub><b>Fusoul Arbaa Plus</b> — dashboard</sub></td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/mohamad-alshatter/AlRashid-Plus"><img src="https://raw.githubusercontent.com/mohamad-alshatter/mohamad-alshatter/main/screenshots/alrashid-assistant.png" width="400" alt="AlRashid Plus assistant"/></a><br/><sub>Offline Arabic AI assistant</sub></td>
+<td align="center"><a href="https://github.com/mohamad-alshatter/FusoulArbaa-Plus"><img src="https://raw.githubusercontent.com/mohamad-alshatter/mohamad-alshatter/main/screenshots/fusoul-workers.png" width="400" alt="Fusoul Arbaa Plus workers"/></a><br/><sub>Workers &amp; payroll</sub></td>
+</tr>
+</table>
+
 ---
 
 ### 📚 Background
